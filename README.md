@@ -71,3 +71,7 @@ This app has no storefront of its own and needs none. Everything it produces lan
 ## Support
 
 Open an issue in this repository.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).

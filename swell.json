@@ -1,5 +1,6 @@
 {
 	"description": "Print-on-demand fulfillment: shipping rates, orders and tracking",
+	"repository_url": "https://github.com/swellstores/printful-app",
 	"id": "printful",
 	"name": "Printful",
 	"support_email": "support@swell.is",
