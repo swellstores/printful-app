@@ -5,7 +5,7 @@
 	"name": "Printful",
 	"support_email": "support@swell.is",
 	"type": "integration",
-	"version": "1.0.10",
+	"version": "1.0.11",
 	"permissions": [],
 	"extensions": [
 		{
