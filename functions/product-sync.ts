@@ -4,10 +4,10 @@ import { FUNCTION_LEASE_SECONDS, releaseLease, takeLease } from "./lib/lease";
 
 export const config: SwellConfig = {
   description: "Create and update Swell products from the products designed in Printful",
-  // Hourly catches up on changes; the "Sync products now" action pulls new
-  // designs right away.
+  // Every 6 hours catches up on changes; the "Sync products now" action pulls
+  // new designs right away.
   cron: {
-    schedule: "0 * * * *",
+    schedule: "0 */6 * * *",
   },
 };
 

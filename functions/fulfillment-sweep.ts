@@ -8,7 +8,7 @@ const BATCH = 25;
 export const config: SwellConfig = {
   description: "Re-arm Printful fulfillment jobs whose scheduled wake-up was lost",
   cron: {
-    schedule: "*/10 * * * *",
+    schedule: "30 * * * *",
   },
 };
 

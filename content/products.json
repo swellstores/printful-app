@@ -41,7 +41,7 @@
           "id": "sync_now",
           "label": "Sync from Printful",
           "function": "sync-products",
-          "hint": "Syncs all your Printful products in the background instead of waiting for the hourly sync.",
+          "hint": "Syncs all your Printful products in the background instead of waiting for the next scheduled sync, every 6 hours.",
           "loading_label": "Starting the Printful sync…"
         }
       ],

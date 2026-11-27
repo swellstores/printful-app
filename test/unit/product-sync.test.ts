@@ -39,7 +39,7 @@ beforeEach(() => {
   vi.spyOn(console, "log").mockImplementation(() => {});
 });
 
-describe("hourly product sync", () => {
+describe("scheduled product sync", () => {
   it("skips while another sync holds the lease", async () => {
     vi.mocked(takeLease).mockResolvedValue({
       taken: false,
