@@ -8,6 +8,8 @@ export const config: SwellConfig = {
   // new designs right away.
   cron: {
     schedule: "0 */6 * * *",
+    // Skipped without a Printful API token
+    conditions: { $settings: { printful: { api_token: { $empty: false } } } },
   },
 };
 

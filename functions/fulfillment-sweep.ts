@@ -9,6 +9,8 @@ export const config: SwellConfig = {
   description: "Re-arm Printful fulfillment jobs whose scheduled wake-up was lost",
   cron: {
     schedule: "30 * * * *",
+    // Skipped without a Printful API token
+    conditions: { $settings: { printful: { api_token: { $empty: false } } } },
   },
 };
 
