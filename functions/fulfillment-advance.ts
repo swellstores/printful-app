@@ -15,7 +15,7 @@ const BASE_BACKOFF_SECONDS = 30;
 const MAX_BACKOFF_SECONDS = 3600;
 
 // How often a confirmed order is checked for shipments and failures.
-const TRACK_INTERVAL_SECONDS = 600;
+const TRACK_INTERVAL_SECONDS = 3600;
 
 const HOLD_MESSAGE =
   "Held as a draft: live fulfillment is off, or this is not the live environment. " +
