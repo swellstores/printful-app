@@ -1,19 +1,18 @@
 {
   "label": "Printful",
-  "description": "1. In Printful, add a Manual order platform / API store and design your products in it. 2. Open Settings → Developers and create a private token with access to that store only (not your whole account), with the 'orders' and 'sync_products' scopes. 3. Paste it below and save, then choose Actions → Test connection to check it, and Actions → Sync products now. Your products arrive in Swell as drafts to review, and a sync every 6 hours keeps them up to date. 4. Enable the carrier in Settings → Shipping → Printful, then click Save changes — rates do not dispatch until you do. 5. Leave Live fulfillment off until you have inspected a draft order in the Printful dashboard.",
+  "description": "1. In Printful, add a Manual order platform / API store and design your products in it. 2. Paste a token for that store below and save, then choose Actions → Test connection and Actions → Sync products now. Products arrive in Swell as drafts and sync every 6 hours. 3. Enable the carrier in Settings → Shipping → Printful and click Save changes: rates aren't offered until you do. 4. Leave Live fulfillment off until a draft order looks right in Printful.",
   "actions": [
     {
       "id": "test_connection",
       "label": "Test connection",
       "function": "test-connection",
-      "loading_label": "Testing…",
-      "hint": "Checks the API token, its scopes and its store with Printful"
+      "loading_label": "Testing…"
     },
     {
       "id": "sync_now",
       "label": "Sync products now",
       "function": "sync-products",
-      "hint": "Syncs all your Printful products in the background instead of waiting for the next scheduled sync, every 6 hours.",
+      "hint": "Runs the 6-hourly sync now",
       "loading_label": "Starting the Printful sync…",
       "conditions": {
         "api_token": {
@@ -35,7 +34,7 @@
       "label": "Live fulfillment",
       "type": "toggle",
       "default": false,
-      "description": "When off, paid orders are submitted to Printful as drafts and never confirmed, so nothing is printed or charged. Turn this on only after a draft order looks correct in the Printful dashboard."
+      "description": "When off, paid orders reach Printful as unconfirmed drafts, so nothing is printed or charged."
     },
     {
       "id": "product_source",
@@ -52,7 +51,7 @@
           "value": "swell"
         }
       ],
-      "description": "Choose Swell if your products already exist here. The app then never creates products: a Printful product whose external ID is a Swell product's ID is linked automatically, and you link the others from each product's Actions menu."
+      "description": "With Swell, the app never creates products: a Printful product whose external ID is a Swell product's ID is linked automatically, and you link the others from each product's Actions menu."
     },
     {
       "id": "fallback_rate",
@@ -66,14 +65,14 @@
       "label": "Fallback service name",
       "type": "text",
       "default": "Standard shipping",
-      "description": "Name shown at checkout for the fallback rate."
+      "description": "Shown at checkout."
     },
     {
       "id": "sync_now",
       "type": "action",
       "label": "Sync now",
       "function": "sync-products",
-      "hint": "Syncs all your Printful products in the background instead of waiting for the next scheduled sync, every 6 hours.",
+      "hint": "Runs the 6-hourly sync now",
       "loading_label": "Starting the Printful sync…",
       "conditions": {
         "api_token": {

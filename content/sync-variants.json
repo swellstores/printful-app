@@ -1,7 +1,7 @@
 {
   "collection": "sync-variants",
   "label": "Printful variants",
-  "description": "Which Swell variant each Printful variant is sold as. Maintained by the product sync; nothing here needs editing.",
+  "description": "Maintained by the product sync; nothing here needs editing.",
   "fields": [
     {
       "id": "name",

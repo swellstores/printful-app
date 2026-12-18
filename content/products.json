@@ -7,7 +7,7 @@
       "type": "number",
       "admin_span": 2,
       "readonly": true,
-      "description": "The Printful product this was created from. Edit its design, variants and print files in Printful; the sync adds new variants here and takes removed ones off sale. Name, description, prices and photos are yours to edit in Swell."
+      "description": "Edit its design, variants and print files in Printful; the sync adds new variants here and takes removed ones off sale. Name, description, prices and photos are yours to edit in Swell."
     },
     {
       "id": "date_synced",
@@ -41,7 +41,7 @@
           "id": "sync_now",
           "label": "Sync from Printful",
           "function": "sync-products",
-          "hint": "Syncs all your Printful products in the background instead of waiting for the next scheduled sync, every 6 hours.",
+          "hint": "Runs the 6-hourly sync now",
           "loading_label": "Starting the Printful sync…"
         }
       ],
@@ -50,7 +50,6 @@
           "id": "resync_selected",
           "label": "Resync from Printful",
           "function": "resync-products",
-          "hint": "Re-reads variants from Printful for the selected products, in the background.",
           "loading_label": "Starting the resync…",
           "modal": {
             "title": "Resync the selected products?",
@@ -75,7 +74,6 @@
           "id": "resync",
           "label": "Resync from Printful",
           "function": "product-resync",
-          "hint": "Re-reads this product's variants from Printful.",
           "loading_label": "Resyncing product…",
           "conditions": {
             "$app.printful.sync_product_id": {
@@ -87,7 +85,6 @@
           "id": "link",
           "label": "Link to Printful product",
           "function": "product-link",
-          "hint": "Prints orders for this product from a product you designed in Printful.",
           "loading_label": "Linking to Printful…",
           "modal": {
             "title": "Link to a Printful product",
@@ -112,7 +109,6 @@
           "id": "unlink",
           "label": "Unlink from Printful",
           "function": "product-link",
-          "hint": "Stops sending orders for this product to Printful.",
           "loading_label": "Unlinking…",
           "modal": {
             "title": "Unlink from Printful?",

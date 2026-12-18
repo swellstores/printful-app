@@ -6,24 +6,21 @@
       "label": "Printful order ID",
       "type": "text",
       "readonly": true,
-      "admin_span": 2,
-      "description": "Set when the order is created at Printful"
+      "admin_span": 2
     },
     {
       "id": "printful_status",
       "label": "Printful status",
       "type": "text",
       "readonly": true,
-      "admin_span": 2,
-      "description": "Latest status reported by Printful"
+      "admin_span": 2
     },
     {
       "id": "submit_state",
       "label": "Submission state",
       "type": "text",
       "readonly": true,
-      "admin_span": 2,
-      "description": "Where this order is in the Printful submission sequence"
+      "admin_span": 2
     },
     {
       "id": "confirmed_at",
@@ -37,8 +34,7 @@
       "id": "dashboard_url",
       "label": "View in Printful",
       "type": "url",
-      "readonly": true,
-      "description": "Open this order in the Printful dashboard"
+      "readonly": true
     },
     {
       "id": "last_error",
@@ -85,7 +81,7 @@
           "id": "recheck",
           "label": "Recheck in Printful",
           "function": "order-recheck",
-          "hint": "Checks Printful again for an order it marked failed, and tracks it again if it was fixed there.",
+          "hint": "Tracks the order again if it was fixed in Printful.",
           "loading_label": "Checking Printful…",
           "conditions": {
             "$app.printful.submit_state": "failed"

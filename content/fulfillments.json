@@ -1,7 +1,7 @@
 {
   "collection": "fulfillments",
   "label": "Printful fulfillments",
-  "description": "Operator view of the Printful submission jobs. To retry a stuck or failed job, set its state back to Pending and clear the next attempt date.",
+  "description": "To retry a stuck or failed job, set its state back to Pending and clear the next attempt date.",
   "fields": [
     {
       "id": "order",
@@ -16,7 +16,7 @@
       "label": "State",
       "type": "select",
       "admin_span": 2,
-      "description": "Set back to Pending to retry. Confirmed means Printful has already been charged \u2014 do not reset it",
+      "description": "Set back to Pending to retry. Don't reset a Confirmed job: Printful has already charged for it",
       "options": [
         {
           "label": "Pending",
@@ -53,7 +53,7 @@
       "type": "text",
       "readonly": true,
       "admin_span": 2,
-      "description": "Swell order id sent to Printful, used to re-read an order instead of creating a second one"
+      "description": "The Swell order ID, so Printful never gets the order twice"
     },
     {
       "id": "attempts",
