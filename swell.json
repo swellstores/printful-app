@@ -19,28 +19,28 @@
 	"documentation_url": "https://developers.swell.is/app-guides/printful",
 	"images": [
 		{
-			"id": "paid-order-to-tracking",
-			"title": "Paid orders to Printful, tracking back",
-			"description": "Paid orders go to Printful automatically, and each Printful shipment comes back to the Swell order with its tracking number.",
-			"image_src": "assets/screenshots/1-paid-order-to-tracking.png"
+			"id": "cover",
+			"title": "Printful for Swell",
+			"description": "Sell your own designs without holding stock: Printful prints and ships each order, and the tracking comes back to Swell.",
+			"image_src": "assets/screenshots/1-cover.png"
 		},
 		{
-			"id": "live-rates-at-checkout",
-			"title": "Live Printful rates at checkout",
-			"description": "Shoppers see Printful shipping rates for their address next to your own services, with an optional fallback rate for slow quotes.",
-			"image_src": "assets/screenshots/2-live-rates-at-checkout.png"
+			"id": "how-it-works",
+			"title": "From your design to their door",
+			"description": "Design in Printful, review the draft in Swell, and paid orders go to Printful. Nothing is printed or charged until live fulfillment is on.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
 		},
 		{
-			"id": "try-before-it-costs",
-			"title": "Try it before it costs anything",
-			"description": "Live fulfillment starts off, so paid orders reach Printful as unconfirmed drafts. Nothing is printed or charged until you switch it on.",
-			"image_src": "assets/screenshots/3-try-before-it-costs.png"
+			"id": "products",
+			"title": "Design in Printful, sell in Swell",
+			"description": "Products you design in Printful appear in Swell with their photos and prices, and the list shows when each one last synced.",
+			"image_src": "assets/screenshots/3-products.png"
 		},
 		{
-			"id": "problems-where-you-work",
-			"title": "Problems show up where you work",
-			"description": "Rejected orders are flagged on the Swell order and emailed to your admins, and retry when you set the fulfillment job back to Pending.",
-			"image_src": "assets/screenshots/4-problems-where-you-work.png"
+			"id": "tracking",
+			"title": "Every Printful parcel, tracked in Swell",
+			"description": "Printful sent this order in two parcels. Each one is added to the Swell order as a shipment with its own tracking number.",
+			"image_src": "assets/screenshots/4-tracking.png"
 		}
 	]
 }
